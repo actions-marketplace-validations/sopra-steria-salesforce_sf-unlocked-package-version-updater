@@ -10,7 +10,7 @@ jobs:
     name: TypeScript Tests
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7.0.1
       - uses: actions/setup-node@v4
         with:
           node-version-file: .node-version
@@ -22,7 +22,7 @@ jobs:
     name: GitHub Actions Test
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7.0.1
       - run: |
           echo "VERSION_BEFORE=$(jq -r '.packageDirectories[0].versionNumber' sfdx-project.json)" >> $GITHUB_ENV
       - name: Print Output (Before)
